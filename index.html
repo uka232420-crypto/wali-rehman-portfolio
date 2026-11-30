@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wali Rehman | Digital Marketing, AI & Python Portfolio</title>
+  <meta name="description" content="Portfolio of Wali Rehman — Education & expertise in Digital Marketing, Artificial Intelligence, and Python Development." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Custom Interactive Cursor & Ambient Spotlight -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+  <div class="mouse-spotlight" id="mouseSpotlight" aria-hidden="true"></div>
+
+  <!-- Interactive Particle Network Background -->
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand magnetic" data-strength="18">
+        <span class="brand-badge">WR</span>
+        <span class="brand-text">Wali Rehman</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          href="https://wa.me/9233355906420?text=Assalam%20o%20Alaikum%20Wali%20Rehman%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-whatsapp-sm magnetic"
+          data-strength="20"
+        >
+          <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.51.08-1.15.11-1.86-.12-.44-.14-1-.32-1.72-.63-3.02-1.3-4.99-4.35-5.14-4.55-.15-.2-1.22-1.62-1.22-3.09s.77-2.2 1.05-2.5c.27-.3.6-.38.8-.38.2 0 .4 0 .58.01.19.01.44-.07.69.52.24.59.84 2.05.91 2.2.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.17-.32.38-.45.51-.15.15-.31.31-.13.62.18.3.79 1.3 1.69 2.1 1.16 1.04 2.14 1.36 2.45 1.51.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.27.1 1.74.82 2.04.97.3.15.5.22.58.35.07.13.07.75-.17 1.43z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>Available for Projects & Collaborations</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Wali Rehman</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Bridging <span class="highlight">Digital Marketing</span>,
+            <span class="highlight">Artificial Intelligence</span>, and
+            <span class="highlight">Python</span> to build data-driven growth systems and smart automation.
+          </p>
+
+          <div class="hero-tags">
+            <span class="tag parallax-item" data-depth="10">Digital Marketing</span>
+            <span class="tag parallax-item" data-depth="16">Artificial Intelligence</span>
+            <span class="tag parallax-item" data-depth="12">Python Development</span>
+          </div>
+
+          <div class="hero-cta">
+            <a
+              href="https://wa.me/9233355906420?text=Assalam%20o%20Alaikum%20Wali%20Rehman%2C%20I%20would%20like%20to%20discuss%20a%20project."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp magnetic"
+              data-strength="25"
+            >
+              <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.51.08-1.15.11-1.86-.12-.44-.14-1-.32-1.72-.63-3.02-1.3-4.99-4.35-5.14-4.55-.15-.2-1.22-1.62-1.22-3.09s.77-2.2 1.05-2.5c.27-.3.6-.38.8-.38.2 0 .4 0 .58.01.19.01.44-.07.69.52.24.59.84 2.05.91 2.2.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.17-.32.38-.45.51-.15.15-.31.31-.13.62.18.3.79 1.3 1.69 2.1 1.16 1.04 2.14 1.36 2.45 1.51.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.27.1 1.74.82 2.04.97.3.15.5.22.58.35.07.13.07.75-.17 1.43z"/>
+              </svg>
+              <span>Chat on WhatsApp</span>
+            </a>
+
+            <a href="tel:033355906420" class="btn btn-secondary magnetic" data-strength="20">
+              <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>033355906420</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive 3D Portrait Card -->
+        <div class="hero-visual reveal">
+          <div class="portrait-stage" id="portraitStage">
+            <div class="portrait-glow"></div>
+            <div class="portrait-card tilt-card" data-tilt-max="14">
+              <div class="tilt-glare"></div>
+              <div class="portrait-frame">
+                <img
+                  src="profile.jpg"
+                  alt="Wali Rehman - Digital Marketing, AI & Python Specialist"
+                  class="portrait-img"
+                  onerror="this.style.display='none'; document.getElementById('avatarFallback').style.display='flex';"
+                />
+                <div id="avatarFallback" class="avatar-fallback" style="display: none;">
+                  <span>WR</span>
+                </div>
+              </div>
+
+              <!-- Floating Parallax Skill Badges -->
+              <div class="float-badge badge-top-left parallax-item" data-depth="28">
+                <span class="badge-dot cyan"></span>
+                <div>
+                  <strong>AI & Automation</strong>
+                  <small>Smart Workflows</small>
+                </div>
+              </div>
+
+              <div class="float-badge badge-bottom-right parallax-item" data-depth="34">
+                <span class="badge-dot emerald"></span>
+                <div>
+                  <strong>Python & Marketing</strong>
+                  <small>Growth + Code</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to about section">
+        <span class="mouse-wheel"></span>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">About Me</span>
+          <h2 class="section-title">Combining Strategy, Intelligence & Code</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-card tilt-card reveal" data-tilt-max="8">
+            <div class="tilt-glare"></div>
+            <p class="about-lead">
+              I am <strong>Wali Rehman</strong>, a multidisciplinary learner and builder trained in
+              <strong>Digital Marketing</strong>, <strong>Artificial Intelligence (AI)</strong>, and
+              <strong>Python Programming</strong>.
+            </p>
+            <p class="about-body">
+              Instead of treating marketing and technology as separate worlds, I combine creative audience growth with AI tools and Python automation—turning insights into measurable campaigns, automated reporting, and intelligent digital experiences.
+            </p>
+            <div class="about-contact-strip">
+              <div>
+                <span class="meta-label">Direct Phone / WhatsApp</span>
+                <strong class="meta-value">033355906420</strong>
+              </div>
+              <button class="btn-copy magnetic" id="copyPhoneBtn" data-phone="033355906420" data-strength="15">
+                Copy Number
+              </button>
+            </div>
+          </div>
+
+          <div class="stats-grid reveal">
+            <div class="stat-card glass-card tilt-card" data-tilt-max="12">
+              <div class="tilt-glare"></div>
+              <div class="stat-icon cyan">DM</div>
+              <h3>Digital Marketing</h3>
+              <p>SEO, Social Media Ads, Content Strategy & Conversion Analytics</p>
+            </div>
+            <div class="stat-card glass-card tilt-card" data-tilt-max="12">
+              <div class="tilt-glare"></div>
+              <div class="stat-icon violet">AI</div>
+              <h3>Artificial Intelligence</h3>
+              <p>AI Workflows, Prompt Engineering, LLM Integration & Smart Tools</p>
+            </div>
+            <div class="stat-card glass-card tilt-card" data-tilt-max="12">
+              <div class="tilt-glare"></div>
+              <div class="stat-icon emerald">PY</div>
+              <h3>Python</h3>
+              <p>Automation Scripts, Data Analysis, Web Scraping & APIs</p>
+            </div>
+            <div class="stat-card glass-card tilt-card" data-tilt-max="12">
+              <div class="tilt-glare"></div>
+              <div class="stat-icon amber">24/7</div>
+              <h3>Direct Reach</h3>
+              <p>Fast communication via Call or WhatsApp on 033355906420</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Education & Training</span>
+          <h2 class="section-title">Academic & Technical Foundation</h2>
+          <p class="section-desc">Move your cursor over each card to explore my three core pillars of education.</p>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card glass-card tilt-card spotlight-card reveal" data-tilt-max="12">
+            <div class="tilt-glare"></div>
+            <div class="edu-top">
+              <span class="edu-badge">01 / Marketing</span>
+              <div class="edu-icon-wrap cyan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 3v18h18M7 14l4-4 4 4 5-6" />
+                </svg>
+              </div>
+            </div>
+            <h3>Digital Marketing</h3>
+            <p class="edu-desc">
+              Comprehensive training in modern online growth, audience targeting, search optimization, and performance advertising.
+            </p>
+            <ul class="edu-list">
+              <li>Search Engine Optimization (SEO & Keyword Research)</li>
+              <li>Meta (Facebook & Instagram) & Google Ads</li>
+              <li>Social Media Growth & Content Strategy</li>
+              <li>Campaign Analytics & Conversion Tracking</li>
+            </ul>
+          </article>
+
+          <article class="edu-card glass-card tilt-card spotlight-card reveal" data-tilt-max="12">
+            <div class="tilt-glare"></div>
+            <div class="edu-top">
+              <span class="edu-badge">02 / Intelligence</span>
+              <div class="edu-icon-wrap violet">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 2a4 4 0 0 1 4 4v1a3 3 0 0 1 3 3v1a3 3 0 0 1-1 5.83V18a4 4 0 0 1-8 0v-1.17A3 3 0 0 1 9 11v-1a3 3 0 0 1 3-3V6a4 4 0 0 1 0-4z" />
+                </svg>
+              </div>
+            </div>
+            <h3>Artificial Intelligence (AI)</h3>
+            <p class="edu-desc">
+              Practical education in generative AI, machine learning concepts, intelligent automation, and AI-assisted productivity.
+            </p>
+            <ul class="edu-list">
+              <li>Generative AI & Prompt Engineering</li>
+              <li>AI Agents & Workflow Automation</li>
+              <li>AI Content, Visual & Marketing Pipelines</li>
+              <li>Foundations of Machine Learning Models</li>
+            </ul>
+          </article>
+
+          <article class="edu-card glass-card tilt-card spotlight-card reveal" data-tilt-max="12">
+            <div class="tilt-glare"></div>
+            <div class="edu-top">
+              <span class="edu-badge">03 / Programming</span>
+              <div class="edu-icon-wrap emerald">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 9l-4 3 4 3m8-6l4 3-4 3m-5 2l2-10" />
+                </svg>
+              </div>
+            </div>
+            <h3>Python Programming</h3>
+            <p class="edu-desc">
+              Hands-on software foundation in Python for building automation tools, processing data, and connecting AI APIs.
+            </p>
+            <ul class="edu-list">
+              <li>Core Python, OOP & Clean Scripting</li>
+              <li>Data Processing with Pandas & NumPy</li>
+              <li>Task Automation & Web Scraping</li>
+              <li>REST API & AI Model Integration</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Core Capabilities</span>
+          <h2 class="section-title">Skills & Proficiency</h2>
+        </div>
+
+        <div class="skills-wrapper glass-card spotlight-card reveal">
+          <div class="skill-item">
+            <div class="skill-head">
+              <span>Digital Marketing (SEO, Meta Ads, Funnel Strategy)</span>
+              <span class="skill-pct">92%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="92%"></div></div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-head">
+              <span>Artificial Intelligence (Prompting, AI Workflows, Automation)</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-head">
+              <span>Python Development (Scripting, Data Analysis, APIs)</span>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="88%"></div></div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-head">
+              <span>Data Analytics & Marketing Automation</span>
+              <span class="skill-pct">86%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="86%"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Showcase -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Featured Work</span>
+          <h2 class="section-title">How My Skills Come Together</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card glass-card tilt-card spotlight-card reveal" data-tilt-max="10">
+            <div class="tilt-glare"></div>
+            <span class="project-tag">AI + Digital Marketing</span>
+            <h3>AI-Powered Ad & Content Engine</h3>
+            <p>
+              Combines audience research with structured AI prompt pipelines to generate high-converting ad copies, hooks, and SEO briefs in minutes.
+            </p>
+            <div class="project-tech">
+              <span>AI Workflows</span>
+              <span>Meta Ads</span>
+              <span>SEO</span>
+            </div>
+          </article>
+
+          <article class="project-card glass-card tilt-card spotlight-card reveal" data-tilt-max="10">
+            <div class="tilt-glare"></div>
+            <span class="project-tag">Python + Automation</span>
+            <h3>Marketing Data & Lead Scraper</h3>
+            <p>
+              Python automation script that collects, cleans, and structures business leads and campaign metrics into ready-to-use Excel/CSV reports.
+            </p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>Pandas</span>
+              <span>Automation</span>
+            </div>
+          </article>
+
+          <article class="project-card glass-card tilt-card spotlight-card reveal" data-tilt-max="10">
+            <div class="tilt-glare"></div>
+            <span class="project-tag">Python + AI</span>
+            <h3>Smart WhatsApp & Chat Assistant</h3>
+            <p>
+              Intelligent responder prototype powered by Python and AI APIs to qualify customer inquiries and route leads directly to sales teams.
+            </p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>LLM APIs</span>
+              <span>Growth</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-box glass-card spotlight-card reveal">
+          <div class="contact-info">
+            <span class="section-kicker">Get In Touch</span>
+            <h2 class="section-title">Let's Work Together</h2>
+            <p>
+              Looking for Digital Marketing growth, AI automation, or Python solutions? Reach out directly via call or WhatsApp.
+            </p>
+
+            <div class="contact-methods">
+              <a href="tel:033355906420" class="contact-chip tilt-card" data-tilt-max="8">
+                <div class="chip-icon phone">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div>
+                  <small>Call Number</small>
+                  <strong>033355906420</strong>
+                </div>
+              </a>
+
+              <a
+                href="https://wa.me/9233355906420?text=Assalam%20o%20Alaikum%20Wali%20Rehman%2C%20I%20saw%20your%20portfolio."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-chip wa-chip tilt-card"
+                data-tilt-max="8"
+              >
+                <div class="chip-icon wa">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.51.08-1.15.11-1.86-.12-.44-.14-1-.32-1.72-.63-3.02-1.3-4.99-4.35-5.14-4.55-.15-.2-1.22-1.62-1.22-3.09s.77-2.2 1.05-2.5c.27-.3.6-.38.8-.38.2 0 .4 0 .58.01.19.01.44-.07.69.52.24.59.84 2.05.91 2.2.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.17-.32.38-.45.51-.15.15-.31.31-.13.62.18.3.79 1.3 1.69 2.1 1.16 1.04 2.14 1.36 2.45 1.51.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.27.1 1.74.82 2.04.97.3.15.5.22.58.35.07.13.07.75-.17 1.43z"/>
+                  </svg>
+                </div>
+                <div>
+                  <small>WhatsApp Direct</small>
+                  <strong>Message 033355906420</strong>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Send Quick WhatsApp Message Form -->
+          <form class="wa-form" id="waForm">
+            <h3>Send a Quick WhatsApp Message</h3>
+            <div class="form-group">
+              <label for="visitorName">Your Name</label>
+              <input type="text" id="visitorName" placeholder="e.g. Ali Khan" required />
+            </div>
+            <div class="form-group">
+              <label for="visitorTopic">Topic</label>
+              <select id="visitorTopic">
+                <option value="Digital Marketing">Digital Marketing</option>
+                <option value="Artificial Intelligence">Artificial Intelligence (AI)</option>
+                <option value="Python Development">Python Development</option>
+                <option value="General Inquiry">General Inquiry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="visitorMessage">Message</label>
+              <textarea id="visitorMessage" rows="3" placeholder="Tell me about your project or question..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-whatsapp btn-full magnetic" data-strength="18">
+              <svg class="icon-wa" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.51.08-1.15.11-1.86-.12-.44-.14-1-.32-1.72-.63-3.02-1.3-4.99-4.35-5.14-4.55-.15-.2-1.22-1.62-1.22-3.09s.77-2.2 1.05-2.5c.27-.3.6-.38.8-.38.2 0 .4 0 .58.01.19.01.44-.07.69.52.24.59.84 2.05.91 2.2.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.17-.32.38-.45.51-.15.15-.31.31-.13.62.18.3.79 1.3 1.69 2.1 1.16 1.04 2.14 1.36 2.45 1.51.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.27.1 1.74.82 2.04.97.3.15.5.22.58.35.07.13.07.75-.17 1.43z"/>
+              </svg>
+              <span>Send via WhatsApp</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Wali Rehman. Education in Digital Marketing, AI & Python.</p>
+      <p>Contact: <a href="tel:033355906420">033355906420</a></p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Action Button -->
+  <a
+    href="https://wa.me/9233355906420?text=Assalam%20o%20Alaikum%20Wali%20Rehman%2C%20I%20visited%20your%20portfolio."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-whatsapp magnetic"
+    data-strength="24"
+    aria-label="Chat with Wali Rehman on WhatsApp (033355906420)"
+    title="WhatsApp: 033355906420"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.42 1.3-1.95 1.38-.51.08-1.15.11-1.86-.12-.44-.14-1-.32-1.72-.63-3.02-1.3-4.99-4.35-5.14-4.55-.15-.2-1.22-1.62-1.22-3.09s.77-2.2 1.05-2.5c.27-.3.6-.38.8-.38.2 0 .4 0 .58.01.19.01.44-.07.69.52.24.59.84 2.05.91 2.2.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.17-.32.38-.45.51-.15.15-.31.31-.13.62.18.3.79 1.3 1.69 2.1 1.16 1.04 2.14 1.36 2.45 1.51.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.27.1 1.74.82 2.04.97.3.15.5.22.58.35.07.13.07.75-.17 1.43z"/>
+    </svg>
+    <span class="floating-wa-tooltip">WhatsApp: 033355906420</span>
+  </a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Number copied: 033355906420</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
